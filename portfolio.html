@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品集 | 丁康鹏</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo" lang="en">Ding Kangpeng</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="portfolio.html" class="active">作品</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top: 110px;">
+    <div class="container">
+      <div class="section-header">
+        <h2>作品集</h2>
+        <p>按类型筛选</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="design" aria-pressed="false">视觉设计</button>
+        <button class="filter-btn" data-filter="model" aria-pressed="false">3D 建模</button>
+        <button class="filter-btn" data-filter="video" aria-pressed="false">视频剪辑</button>
+        <button class="filter-btn" data-filter="ai" aria-pressed="false">AI 创作</button>
+      </div>
+
+      <div class="featured-grid" id="portfolioGrid">
+        <div class="featured-card" data-category="design">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-design">视觉设计</span>
+            <h3>品牌VI — XX品牌</h3>
+            <p>Logo、名片、宣传册</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="design">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-design">视觉设计</span>
+            <h3>海报 — 音乐节</h3>
+            <p>活动主视觉</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="design">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-design">视觉设计</span>
+            <h3>包装 — 茶叶礼盒</h3>
+            <p>产品包装设计</p>
+          </div>
+        </div>
+
+        <div class="featured-card" data-category="model">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-model">3D 建模</span>
+            <h3>室内 — 现代客厅</h3>
+            <p>Blender 场景渲染</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="model">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-model">3D 建模</span>
+            <h3>角色 — 游戏人物</h3>
+            <p>ZBrush + SP贴图</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="model">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-model">3D 建模</span>
+            <h3>产品 — 智能手表</h3>
+            <p>C4D 写实渲染</p>
+          </div>
+        </div>
+
+        <div class="featured-card" data-category="video">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-video">视频剪辑</span>
+            <h3>宣传片 — XX科技</h3>
+            <p>AE特效 + 剪辑</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="video">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-video">视频剪辑</span>
+            <h3>Vlog — 旅行日记</h3>
+            <p>PR剪辑 + 调色</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="video">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-video">视频剪辑</span>
+            <h3>MV — 独立音乐</h3>
+            <p>创意剪辑 + VFX</p>
+          </div>
+        </div>
+
+        <div class="featured-card" data-category="ai">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-ai">AI 创作</span>
+            <h3>插画系列 — 梦境</h3>
+            <p>Midjourney + PS</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="ai">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-ai">AI 创作</span>
+            <h3>概念设计 — 未来城市</h3>
+            <p>SD + ComfyUI</p>
+          </div>
+        </div>
+        <div class="featured-card" data-category="ai">
+          <div class="card-thumb"><div class="thumb-placeholder">作品封面</div></div>
+          <div class="card-body">
+            <span class="card-type type-ai">AI 创作</span>
+            <h3>AI短片 — 叙事</h3>
+            <p>Runway + Pika</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 丁康鹏</p>
+  </footer>
+
+  <script src="js/main.js?v=2"></script>
+</body>
+</html>
