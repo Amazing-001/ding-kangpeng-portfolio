@@ -246,6 +246,7 @@ ul { list-style: none; }
   display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 44px;
 }
 .filter-btn {
+  -webkit-tap-highlight-color: transparent;
   padding: 7px 20px; font-size: 0.875rem; font-weight: 600;
   cursor: pointer; transition: var(--transition);
 }
