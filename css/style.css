@@ -71,16 +71,14 @@ ul { list-style: none; }
   display: none; background: transparent; border: none; cursor: pointer;
   flex-direction: column; align-items: center; justify-content: center; gap: 5px;
   width: 44px; height: 44px; margin-right: -6px; border-radius: 50%;
-  transition: background-color 140ms ease-out;
 }
 .menu-toggle span {
   display: block; width: 24px; height: 2px; background: var(--dark);
   transition: transform 140ms ease-out;
 }
-.menu-toggle:active { background-color: rgba(67, 97, 238, 0.14); }
 .menu-toggle:active span { transform: scale(0.88); }
 @media (prefers-reduced-motion: reduce) {
-  .menu-toggle { transition: none; }
+  .menu-toggle span { transition: none; }
   .menu-toggle:active span { transform: none; }
 }
 
